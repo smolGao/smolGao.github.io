@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/projects/personal-portfolio/page-ff3535cbfa16f52c.js"
+4:I[8500,["500","$2","619","$3"],""]
+5:I[7121,[],""]
+6:I[4581,[],""]
+f:I[484,[],"OutletBoundary"]
+12:"ViewportBoundary"
+13:I[484,[],"$12"]
+14:"MetadataBoundary"
+15:I[484,[],"$14"]
+16:"$Sreact.suspense"
+:HL["/_next/static/css/75f44abcc83803bb.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"shell inner-page","children":[["$","h1",null,{"children":"Personal Portfolio"}],["$","p",null,{"children":"A place for recruiters to browse my work and for me to experiment with interactive web design."}],["$","h2",null,{"children":"Design"}],["$","p",null,{"children":"The homepage pairs a short introduction with an interactive particle network. On smaller screens, the visual sits below the project links so the introduction remains the first thing visitors see."}],["$","h2",null,{"children":"Implementation"}],["$","p",null,{"children":"Next.js renders the page content, and a TypeScript client component handles the Canvas 2D drawing. The canvas responds to pointer movement, adapts its density to the available space, and offers a pause control."}],["$","p",null,{"children":["I use ",["$","code",null,{"children":"requestAnimationFrame"}]," to redraw the particle network as it moves. Sine and cosine give each particle a gentle drift around its starting position. Particles connect when they are close enough, using a distance threshold that scales with the canvas width up to 106 pixels."]}],["$","p",null,{"children":"In the first version, the particles could jump to new positions when visitors resumed playback because the browser clock kept advancing during the pause. I fixed this by saving the animation time in a React ref and using the first frame after Play as a fresh timestamp baseline. The network picks up where it left off because only the time between frames while playing advances the animation."}],["$","$L4",null,{"href":"/projects","className":"button button--secondary","children":["All Projects ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],null,["$","$Lf",null,{"children":"$L10"}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+c:[["children",{"s":"personal-portfolio","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/75f44abcc83803bb.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_fee4ca __variable_9f1075","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","header",null,{"id":"top","className":"shell site-header","children":[["$","$L4",null,{"href":"/","className":"wordmark","aria-label":"WG. home","children":["WG",["$","span",null,{"children":"."}]]}],["$","nav",null,{"aria-label":"Main navigation","className":"flex items-center gap-5 sm:gap-9","children":[["$","$L4",null,{"href":"/projects","children":"Projects"}],["$","$L4",null,{"href":"/about","children":"About"}]]}]]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"shell site-footer","children":[["$","span",null,{"children":"WG. / Portfolio"}],["$","a",null,{"href":"#top","children":"Back to top ↑"}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Personal Portfolio | WG."}],["$","meta","1",{"name":"description","content":"Design and implementation of the WG. portfolio."}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"nVaQtfTRq461I-kDblHOr"}
+10:["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]
+8:300
+1a:null
+19:true
+8:C
+18:0
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
